@@ -17,7 +17,7 @@ propcache==0.2.0
 pycares==5.2.1
 pycparser==2.22
 pycryptodomex==3.21.0
-requests==2.32.3
+requests==2.33.0
 setuptools==84.2.1
 urllib3==2.8.0
 yarl==1.15.4
