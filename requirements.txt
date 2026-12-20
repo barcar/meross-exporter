@@ -8,7 +8,7 @@ certifi==2024.8.30
 cffi==1.17.1
 charset-normalizer==3.4.0
 frozenlist==1.4.1
-idna==3.10
+idna==3.22
 meross_iot==0.4.10.4
 multidict==6.1.0
 paho-mqtt==2.2.0
