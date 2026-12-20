@@ -14,7 +14,7 @@ multidict==6.1.0
 paho-mqtt==1.6.1
 prometheus_client==0.21.0
 propcache==0.2.0
-pycares==4.4.0
+pycares==5.2.1
 pycparser==2.22
 pycryptodomex==3.21.0
 requests==2.32.3
