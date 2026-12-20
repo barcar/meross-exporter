@@ -9,7 +9,7 @@ cffi==1.17.1
 charset-normalizer==3.4.0
 frozenlist==1.4.1
 idna==3.10
-meross_iot==0.4.7.3
+meross_iot==0.4.10.4
 multidict==6.1.0
 paho-mqtt==1.6.1
 prometheus_client==0.21.0
